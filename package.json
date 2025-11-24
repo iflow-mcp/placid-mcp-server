@@ -1,5 +1,5 @@
 {
-  "name": "@felores/placid-mcp-server",
+  "name": "@iflow-mcp/placid-mcp-server",
   "version": "1.7.0",
   "description": "Placid.app MCP server to list templates and generate images and videos",
   "type": "module",
